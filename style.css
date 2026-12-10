@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 100%;
+  padding: 20px;
+
+  animation: rainbowBG 10s linear infinite;
+}
+
+
+@keyframes rainbowBG {
+  0%   { background-color: red; }
+  16%  { background-color: orange; }
+  33%  { background-color: yellow; }
+  50%  { background-color: green; }
+  66%  { background-color: blue; }
+  83%  { background-color: indigo; }
+  90% { background-color: violet; }
+  100% { background-color: red  ; }
+}
+
+main {
+  margin: 0 auto;
+  max-width: 400px;
+
+  padding: 30px;
+  background-color: white;
+  border: 2px black solid;
+  border-radius: 20px;
+}
+
+ul {
+  list-style: none;
+  margin: 10px 0;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.red {
+  color: red;
+}
+
+#todo-items {
+  color: blue;
+}
+
+#todo-items li {
+    cursor: pointer;
+    transition: transform 0.2s ease-out;
+}
+
+#todo-items li:hover {
+    animation: runAway 0.5s ease-out forwards;
+}
+
+@keyframes runAway {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(100px, -50px); }
+}
